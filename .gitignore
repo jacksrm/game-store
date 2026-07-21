@@ -1,0 +1,19 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# Local SQLite database
+GameStore.Api/GameStore.db
+GameStore.Api/GameStore.db-shm
+GameStore.Api/GameStore.db-wal
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
